@@ -1,0 +1,23 @@
+# 基础依赖
+requests
+beautifulsoup4
+lxml
+
+# HTML处理
+trafilatura
+
+# PDF处理
+pdfplumber
+pymupdf
+
+# 语言检测
+fasttext
+
+# 去重
+datasketch
+
+# 图像相关（如果需要）
+pillow
+
+# 工具
+markdown

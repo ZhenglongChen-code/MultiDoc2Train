@@ -1,0 +1,18 @@
+[project]
+name = "multidoc2train"
+version = "0.1.0"
+description = "Multi-document to training data converter (HTML/PDF/Markdown -> JSONL)"
+requires-python = ">=3.13"
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+    "lxml",
+    "trafilatura",
+    "pdfplumber",
+    "pymupdf",
+    "fasttext",
+    "datasketch",
+    "pillow",
+    "markdown",
+    "pydantic>=2.12.5",
+]
